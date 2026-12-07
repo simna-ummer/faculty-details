@@ -1,0 +1,16 @@
+{
+  "subjectName": "Software Testing",
+  "subjectCode": "DEMO-CST403",
+  "academicYear": "2026-2027",
+  "branch": "CSE",
+  "semester": "S6",
+  "scheme": "KTU 2019 Scheme (sample; verify against the applicable syllabus)",
+  "description": "A study of software testing fundamentals, testing levels, test design techniques, test management, automation concepts and quality assurance. Demonstration description only.",
+  "modules": [
+    { "id": "module-01", "name": "Fundamentals of Software Testing" },
+    { "id": "module-02", "name": "Black-Box and White-Box Testing" },
+    { "id": "module-03", "name": "Integration and System Testing" },
+    { "id": "module-04", "name": "Test Management and Automation" },
+    { "id": "module-05", "name": "Software Quality Assurance" }
+  ]
+}

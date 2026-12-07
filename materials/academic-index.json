@@ -1,0 +1,13 @@
+{
+  "subjects": [
+    {
+      "id": "2026-2027-cse-s6-software-testing",
+      "academicYear": "2026-2027",
+      "branch": "CSE",
+      "semester": "S6",
+      "subjectName": "Software Testing",
+      "subjectCode": "DEMO-CST403",
+      "path": "materials/2026-2027/CSE/S6/software-testing/"
+    }
+  ]
+}

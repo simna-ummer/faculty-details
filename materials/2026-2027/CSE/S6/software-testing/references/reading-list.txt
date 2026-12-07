@@ -1,0 +1,5 @@
+Suggested reading topics (demonstration file)
+- Software testing fundamentals and terminology
+- Test design techniques
+- Test automation basics
+Check the official syllabus for prescribed textbooks.

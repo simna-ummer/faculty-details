@@ -1,0 +1,11 @@
+{
+  "materials": [
+    { "title": "Syllabus overview (demo)", "category": "syllabus", "type": "Syllabus", "file": "syllabus/syllabus-overview.md", "description": "Lists module titles only. Replace with the official syllabus PDF." },
+    { "title": "Module 1 Introductory Notes (demo)", "category": "modules", "module": "module-01", "type": "Lecture Notes", "file": "modules/module-01/introductory-notes.md", "description": "Sample notes on testing fundamentals." },
+    { "title": "Module 2 Test Design Notes (demo)", "category": "modules", "module": "module-02", "type": "Lecture Notes", "file": "modules/module-02/test-design-notes.md", "description": "Sample notes on black-box and white-box techniques." },
+    { "title": "Module 2 Sample Program: Boundary Values (demo)", "category": "modules", "module": "module-02", "type": "Sample Program", "file": "modules/module-02/boundary_value_demo.py", "description": "Python script generating boundary test inputs." },
+    { "title": "Assignment 1 (demo)", "category": "assignments", "type": "Assignment", "file": "assignments/assignment-01.md", "description": "Practice questions on modules 1 and 2." },
+    { "title": "Boundary Value Generator (demo)", "category": "sample-programs", "type": "Sample Program", "file": "sample-programs/boundary_value_demo.py", "description": "Same sample, listed under programs." },
+    { "title": "Suggested reading list (demo)", "category": "references", "type": "Reference", "file": "references/reading-list.txt", "description": "Topics to look up in standard textbooks." }
+  ]
+}
